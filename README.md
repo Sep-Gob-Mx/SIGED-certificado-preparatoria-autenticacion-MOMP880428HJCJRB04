@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-MOMP880428HJCJRB04
+MOMP880428HJCJRB04
